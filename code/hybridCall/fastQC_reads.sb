@@ -1,0 +1,8 @@
+#!/bin/bash
+
+###############################################################################
+# script setup ################################################################
+# readsFile=${readsDir}/F_A00_R1.fastq.gz
+# outDir=${readsDir}/fastQC
+
+$fastqc -j $java -o $outDir  --extract --delete ${readsFile} ${readsFile/R1/R2}
